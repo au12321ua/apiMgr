@@ -1,0 +1,26 @@
+# Local vault files and backups
+*.api
+*.apimgr
+.key
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+
+# Python environments and tooling
+__pycache__/
+*.py[cod]
+.venv/
+.deps/
+.ruff_cache/
+.pytest_cache/
+*.egg-info/
+
+# Generated artifacts
+build/
+dist/
+*.exe
+*.zip
+*.whl
+*.tar.gz
